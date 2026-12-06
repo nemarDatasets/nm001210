@@ -1,0 +1,77 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Schofield, Holly": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.17807938",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1162/imag.a.1042",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001210",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001210",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/sdata.2018.110",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "Towards a 384-channel magnetoencephalography system based on optically pumped magnetometers",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "meg"
+  ],
+  "resource_type_specific": "MEG Dataset",
+  "sizes": [
+    "3.94 GB (11 files)"
+  ],
+  "formats": [
+    ".fif",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "A BIDS-formatted magnetoencephalography (MEG) dataset supporting the development of a 384-channel MEG system based on optically pumped magnetometers (OPMs). It contains 10 recordings from a single participant across 5 sessions, covering the tasks 'circles' and 'dogday'. The data are a BIDS conversion of the original Zenodo release.",
+  "keywords": [
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "optically pumped magnetometers"
+    },
+    {
+      "term": "OPM-MEG"
+    },
+    {
+      "term": "high-density sensor array"
+    }
+  ],
+  "source_hash": "862ccfcf34815205d51c07adb7a6dc5f3d82f1b0a19ef3a39501963274abe18f"
+}
