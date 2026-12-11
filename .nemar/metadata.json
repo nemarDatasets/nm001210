@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Towards a 384-channel magnetoencephalography system based on optically pumped magnetometers",
-  "description": "This dataset contains optically pumped magnetometer magnetoencephalography (OPM-MEG) recordings from a single participant across five sessions, acquired to demonstrate progress towards a 384-channel OPM-MEG system. It includes ten recordings from two tasks (circles and dogday), sampled at 375 Hz and organized in BIDS with raw FIF files. The data support evaluation of high-density wearable MEG instrumentation.",
+  "description": "A BIDS-formatted optically pumped magnetometer MEG (OPM-MEG) dataset supporting the development of a 384-channel MEG system. It contains 10 recordings from a single participant across 5 sessions, acquired during the tasks 'circles' and 'dogday', with a sampling rate of 375 Hz. The data are a BIDS conversion of a Zenodo release and accompany a publication in Imaging Neuroscience.",
+  "methods_description": "OPM-MEG recordings were acquired from one participant in five sessions with two tasks (circles, dogday). Data are stored as raw FIF files with a sampling frequency of 375 Hz, and written informed consent and ethics approval were obtained.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,6 +16,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
     },
     {
+      "term": "MEG"
+    },
+    {
       "term": "optically pumped magnetometers"
     },
     {
@@ -22,9 +26,6 @@
     },
     {
       "term": "wearable MEG"
-    },
-    {
-      "term": "high-density sensor array"
     }
   ],
   "related_identifiers": [
@@ -75,6 +76,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "OPM-MEG recordings were acquired from one participant in five sessions with two tasks (circles, dogday). Data are stored as raw FIF files with a sampling frequency of 375 Hz, and written informed consent and ethics approval were obtained.",
-  "source_hash": "923d6bb14425b2c4883c9d00b22368cd95b528d81de17b89d88c722f518d6a89"
+  "source_hash": "7d97a4bf95109e77d1a332f1fd3bb47fde7eb48a996b9cfb133b25250803f67c"
 }
