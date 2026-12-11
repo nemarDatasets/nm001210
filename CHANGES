@@ -1,3 +1,8 @@
+1.0.2 2026-12-11
+  - Add root CC-BY-4.0 LICENSE and .gitattributes keeping metadata and NeuralReport outputs in regular Git.
+  - Pin SourceDatasets Version (1.0.0), normalize TRIG channel units from V to n/a across 10 *_channels.tsv files, generate 4-file derivatives/neuralreport/, and verify/anonymize all 10 MEG .fif headers via MNE-Python.
+  - Correct README conversion wording (FIFF format), remove duplicate References block, and bump Version to 1.0.2.
+
 1.0.1 2026-12-06
   - inserted README H1 title matching dataset Name.
   - normalized SourceDatasets DOI to bare identifier.

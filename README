@@ -11,23 +11,17 @@ Niso, G., Gorgolewski, K. J., Bock, E., Brooks, T. L., Flandin, G., Gramfort, A.
 
 
 
-References
-----------
-Appelhoff, S., Sanderson, M., Brooks, T., Vliet, M., Quentin, R., Holdgraf, C., Chaumon, M., Mikulan, E., Tavabi, K., Höchenberger, R., Welke, D., Brunner, C., Rockhill, A., Larson, E., Gramfort, A. and Jas, M. (2019). MNE-BIDS: Organizing electrophysiological data into the BIDS format and facilitating their analysis. Journal of Open Source Software 4: (1896).https://doi.org/10.21105/joss.01896
-
-Niso, G., Gorgolewski, K. J., Bock, E., Brooks, T. L., Flandin, G., Gramfort, A., Henson, R. N., Jas, M., Litvak, V., Moreau, J., Oostenveld, R., Schoffelen, J., Tadel, F., Wexler, J., Baillet, S. (2018). MEG-BIDS, the brain imaging data structure extended to magnetoencephalography. Scientific Data, 5, 180110.https://doi.org/10.1038/sdata.2018.110
-
 ## Files left out
 
 8 auxiliary FIF file(s) of the upstream deposit that are not BIDS recordings (for example event or transform files with names ending in -eve.fif) are not part of this release.
 
 ## Citation and contact
 
-Schofield, Holly. "Towards a 384-channel magnetoencephalography system based on optically pumped magnetometers". https://zenodo.org/records/17807938. This deposit is a BIDS conversion of that release (recordings rewritten as BrainVision float32; see What was converted).
+Schofield, Holly. "Towards a 384-channel magnetoencephalography system based on optically pumped magnetometers". https://zenodo.org/records/17807938. This deposit is a BIDS conversion of that release (10 OPM-MEG FIF recordings across 5 sessions for 1 participant; headers verified anonymized via MNE-Python `read_raw_fif(..., preload=False)`).
 
 ## Conversion
 
-Packaged as BIDS MEG (`DatasetType`: `raw`) with BIDS sidecars; signal values were carried over to float32 as described in What was converted. Sidecar sampling frequency: 375.0 Hz.
+Packaged as BIDS MEG (`DatasetType`: `raw`) with BIDS sidecars; recordings are stored in raw FIFF (`.fif`) format with all header identifiers verified anonymized. Sidecar sampling frequency: 375.0 Hz.
 
 ## Licence and ethics status (2026-12-06)
 
@@ -36,4 +30,4 @@ Packaged as BIDS MEG (`DatasetType`: `raw`) with BIDS sidecars; signal values we
 
 ## At a glance
 
-- 1 participant(s); 5 session(s); 10 MEG recording(s); task(s): circles, dogday; device (sidecar): Elekta; sampling 375.0 Hz (values carried over to float32; details in What was converted).
+- 1 participant(s); 5 session(s); 10 MEG recording(s); task(s): circles, dogday; device (sidecar): Elekta; sampling 375.0 Hz (raw OPM-MEG `.fif` recordings, headers verified anonymized; TRIG channel units normalized to n/a in channels.tsv).

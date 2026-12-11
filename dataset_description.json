@@ -6,7 +6,7 @@
     "Schofield, Holly"
   ],
   "License": "CC-BY-4.0",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "EthicsApprovals": [
     "The participant provided written informed consent prior to taking part, and all experiments were approved by the University of Nottingham School of Medicine and Health Sciences Research Ethics Committee."
   ],
@@ -17,7 +17,8 @@
   "SourceDatasets": [
     {
       "URL": "https://zenodo.org/records/17807938",
-      "DOI": "10.5281/zenodo.17807938"
+      "DOI": "10.5281/zenodo.17807938",
+      "Version": "1.0.0"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
