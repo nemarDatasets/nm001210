@@ -1,9 +1,32 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Towards a 384-channel magnetoencephalography system based on optically pumped magnetometers",
+  "description": "This dataset contains optically pumped magnetometer magnetoencephalography (OPM-MEG) recordings from a single participant across five sessions, acquired to demonstrate progress towards a 384-channel OPM-MEG system. It includes ten recordings from two tasks (circles and dogday), sampled at 375 Hz and organized in BIDS with raw FIF files. The data support evaluation of high-density wearable MEG instrumentation.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Schofield, Holly": {}
   },
+  "keywords": [
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "optically pumped magnetometers"
+    },
+    {
+      "term": "OPM-MEG"
+    },
+    {
+      "term": "wearable MEG"
+    },
+    {
+      "term": "high-density sensor array"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.17807938",
@@ -36,42 +59,22 @@
       "relation_type": "References"
     }
   ],
-  "title": "Towards a 384-channel magnetoencephalography system based on optically pumped magnetometers",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "MEG Dataset",
   "modalities": [
     "meg"
   ],
-  "resource_type_specific": "MEG Dataset",
   "sizes": [
     "3.94 GB (11 files)"
   ],
   "formats": [
     ".fif",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "description": "A BIDS-formatted magnetoencephalography (MEG) dataset supporting the development of a 384-channel MEG system based on optically pumped magnetometers (OPMs). It contains 10 recordings from a single participant across 5 sessions, covering the tasks 'circles' and 'dogday'. The data are a BIDS conversion of the original Zenodo release.",
-  "keywords": [
-    {
-      "term": "Magnetoencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
-    },
-    {
-      "term": "MEG"
-    },
-    {
-      "term": "optically pumped magnetometers"
-    },
-    {
-      "term": "OPM-MEG"
-    },
-    {
-      "term": "high-density sensor array"
-    }
-  ],
-  "source_hash": "862ccfcf34815205d51c07adb7a6dc5f3d82f1b0a19ef3a39501963274abe18f"
+  "methods_description": "OPM-MEG recordings were acquired from one participant in five sessions with two tasks (circles, dogday). Data are stored as raw FIF files with a sampling frequency of 375 Hz, and written informed consent and ethics approval were obtained.",
+  "source_hash": "923d6bb14425b2c4883c9d00b22368cd95b528d81de17b89d88c722f518d6a89"
 }
